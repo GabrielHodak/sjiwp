@@ -1,0 +1,40 @@
+body {
+  font-family: Arial, sans-serif;
+  color: #212529;
+  margin: 30px;
+  background-color: rgb(253, 239, 220);
+}
+
+h1 {
+  text-align: center;
+  font-size: 40px;
+  color: #1b4332;
+}
+
+h2 {
+  color: #1b4332;
+}
+
+#obavijest {
+  background-color: #ffe8a3;
+  border: 2px solid #e9b949;
+  text-align: center;
+  font-weight: bold;
+  padding: 10px;
+}
+
+.termin {
+  color: #6c757d;
+  font-style: italic;
+  font-size: 14px;
+}
+
+.novo {
+  background-color: #d8f3dc;
+  color: #1b4332;
+}
+
+.popunjeno {
+  color: #adb5bd;
+  text-decoration: line-through;
+}
